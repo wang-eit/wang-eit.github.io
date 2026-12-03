@@ -15,7 +15,7 @@ var allStudentData={
             imageSrc:"img/Team/liangsuzhe.jpg",
             imageWithHigh:[190,240],
             studentName:"Suzhe Liang ",
-            Supervisor:"Supervisor ： Prof. Changhong Wang",
+            Supervisor:"Research Associate Professor",
             CoSupervisor:"",
             eduBj_1:"Ph.D.: TUM (2019-2024)",
             eduBj_2:"M.S.: CNITECH-CAS (2015-2018)",
@@ -25,8 +25,7 @@ var allStudentData={
             imageSrc:"img/Team/liutingting.jpg",
             imageWithHigh:[190,240],
             studentName:"Tingting Liu",
-            Supervisor:"Supervisor: Prof. Xueliang Sun",
-            CoSupervisor:"Co-Supervisor: Prof. Changhong Wang",
+            Supervisor:"Research Associate Professor",
             eduBj_1:"Ph.D.: TJU (2020-2024)",
             eduBj_2:"M.S.:NBU（2017-2020）",
             selfEmail:" ttliu@eitech.edu.cn"
