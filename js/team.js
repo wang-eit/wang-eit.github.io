@@ -11,11 +11,6 @@ var allStudentData={
             eduBj_2:"B.E.: Sichuan University (2012-2016)",
             selfEmail:"ypsun@eitech.edu.cn"
         },
-        
-    ],
-
-    posPhD:[
-
         {
             imageSrc:"img/Team/liangsuzhe.jpg",
             imageWithHigh:[190,240],
@@ -26,6 +21,21 @@ var allStudentData={
             eduBj_2:"M.S.: CNITECH-CAS (2015-2018)",
             selfEmail:"szliang@eitech.edu.cn"
         },
+        {
+            imageSrc:"img/Team/liutingting.jpg",
+            imageWithHigh:[190,240],
+            studentName:"Tingting Liu",
+            Supervisor:"Supervisor: Prof. Xueliang Sun",
+            CoSupervisor:"Co-Supervisor: Prof. Changhong Wang",
+            eduBj_1:"Ph.D.: TJU (2020-2024)",
+            eduBj_2:"M.S.:NBU（2017-2020）",
+            selfEmail:" ttliu@eitech.edu.cn"
+        },
+    ],
+
+    posPhD:[
+
+        
         {
             imageSrc:"img/Team/TuoKaiyong.jpg",
             imageWithHigh:[170,240],
@@ -48,16 +58,7 @@ var allStudentData={
             eduBj_2:"M.D.: USTB (2017-2019)",
             selfEmail:"wangchao1@eitech.edu.cn"
         },
-           {
-            imageSrc:"img/Team/liutingting.jpg",
-            imageWithHigh:[190,240],
-            studentName:"Tingting Liu",
-            Supervisor:"Supervisor: Prof. Xueliang Sun",
-            CoSupervisor:"Co-Supervisor: Prof. Changhong Wang",
-            eduBj_1:"Ph.D.: TJU (2020-2024)",
-            eduBj_2:"M.S.:NBU（2017-2020）",
-            selfEmail:" ttliu@eitech.edu.cn"
-        },
+           
         {
             imageSrc:"img/Team/weimingfeng.jpg",
             imageWithHigh:[190,240],
