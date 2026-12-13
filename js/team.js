@@ -1,16 +1,16 @@
 var allStudentData={
 
     RapProf:[
-        {
-            imageSrc:"img/Team/sunyipeng.jpg",
-            imageWithHigh:[170,240],
-            studentName:"Yipeng Sun",
-            Supervisor:"Research Associate Professor",
-            CoSupervisor:"",
-            eduBj_1:"Ph.D.: UWO (2017-2021)",
-            eduBj_2:"B.E.: Sichuan University (2012-2016)",
-            selfEmail:"ypsun@eitech.edu.cn"
-        },
+        // {
+        //     imageSrc:"img/Team/sunyipeng.jpg",
+        //     imageWithHigh:[170,240],
+        //     studentName:"Yipeng Sun",
+        //     Supervisor:"Research Associate Professor",
+        //     CoSupervisor:"",
+        //     eduBj_1:"Ph.D.: UWO (2017-2021)",
+        //     eduBj_2:"B.E.: Sichuan University (2012-2016)",
+        //     selfEmail:"ypsun@eitech.edu.cn"
+        // },
         {
             imageSrc:"img/Team/liangsuzhe.jpg",
             imageWithHigh:[190,240],
